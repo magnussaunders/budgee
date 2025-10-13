@@ -1,0 +1,16 @@
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: budgee-mongodb
+    hostname: budgee-mongodb
+    ports:
+      - "27017:27017"
+    networks:
+      - budgee-network
+    environment:
+      - MONGO_INITDB_ROOT_USERNAME=budgee
+      - MONGO_INITDB_ROOT_PASSWORD=thisisAdmin123?
+
+networks:
+  budgee-network:
+    driver: bridge
