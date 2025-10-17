@@ -8,3 +8,35 @@
 /dataSources.local.xml
 .idea/
 **/node_modules/
+
+# Compiled output
+**/dist
+**/tmp
+**/out-tsc
+**/bazel-out
+
+# Node
+**/npm-debug.log
+**/yarn-error.log
+
+# IDEs and editors
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Miscellaneous
+**/.angular/cache
+**/.sass-cache/
+**/connect.lock
+**/coverage
+**/libpeerconnection.log
+**/testem.log
+**/typings
+**/__screenshots__/
+
+# System files
+**/.DS_Store
+**/Thumbs.db
